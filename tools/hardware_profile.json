@@ -1,0 +1,107 @@
+{
+  "target_address": "D8:BC:38:2D:CA:52",
+  "device_name": null,
+  "connected": true,
+  "services": [
+    {
+      "uuid": "00001801-0000-1000-8000-00805f9b34fb",
+      "description": "Generic Attribute Profile",
+      "characteristics": [
+        {
+          "uuid": "00002a05-0000-1000-8000-00805f9b34fb",
+          "description": "Service Changed",
+          "properties": [
+            "indicate"
+          ],
+          "descriptors": [
+            "00002902-0000-1000-8000-00805f9b34fb"
+          ]
+        }
+      ]
+    },
+    {
+      "uuid": "00001800-0000-1000-8000-00805f9b34fb",
+      "description": "Generic Access Profile",
+      "characteristics": [
+        {
+          "uuid": "00002a00-0000-1000-8000-00805f9b34fb",
+          "description": "Device Name",
+          "properties": [
+            "read"
+          ],
+          "descriptors": []
+        },
+        {
+          "uuid": "00002a01-0000-1000-8000-00805f9b34fb",
+          "description": "Appearance",
+          "properties": [
+            "read"
+          ],
+          "descriptors": []
+        },
+        {
+          "uuid": "00002aa6-0000-1000-8000-00805f9b34fb",
+          "description": "Central Address Resolution",
+          "properties": [
+            "read"
+          ],
+          "descriptors": []
+        }
+      ]
+    },
+    {
+      "uuid": "0000abf0-0000-1000-8000-00805f9b34fb",
+      "description": "Vendor specific",
+      "characteristics": [
+        {
+          "uuid": "0000abf1-0000-1000-8000-00805f9b34fb",
+          "description": "Vendor specific",
+          "properties": [
+            "read",
+            "write-without-response"
+          ],
+          "descriptors": []
+        },
+        {
+          "uuid": "0000abf2-0000-1000-8000-00805f9b34fb",
+          "description": "Vendor specific",
+          "properties": [
+            "notify",
+            "read"
+          ],
+          "descriptors": [
+            "00002902-0000-1000-8000-00805f9b34fb"
+          ]
+        },
+        {
+          "uuid": "0000abf3-0000-1000-8000-00805f9b34fb",
+          "description": "Vendor specific",
+          "properties": [
+            "read",
+            "write-without-response"
+          ],
+          "descriptors": []
+        },
+        {
+          "uuid": "0000abf4-0000-1000-8000-00805f9b34fb",
+          "description": "Vendor specific",
+          "properties": [
+            "notify",
+            "read"
+          ],
+          "descriptors": [
+            "00002902-0000-1000-8000-00805f9b34fb"
+          ]
+        }
+      ]
+    }
+  ],
+  "candidate_rx_char": "0000abf1-0000-1000-8000-00805f9b34fb",
+  "candidate_tx_char": "00002a05-0000-1000-8000-00805f9b34fb",
+  "msp_test_result": {
+    "tested": true,
+    "success": false,
+    "response_hex": null,
+    "details": "Could not start notify on 0002: Access Denied"
+  }
+}

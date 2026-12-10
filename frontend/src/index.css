@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Binance Design Analysis System Tokens */
+    --binance-primary: #fcd535;
+    --binance-primary-active: #f0b90b;
+    --binance-primary-disabled: #3a3a1f;
+    --binance-on-primary: #181a20;
+
+    --binance-canvas-dark: #0b0e11;
+    --binance-surface-card: #1e2329;
+    --binance-surface-elevated: #2b3139;
+    --binance-hairline: #2b3139;
+
+    --binance-body: #eaecef;
+    --binance-muted: #707a8a;
+    --binance-muted-strong: #929aa5;
+    --binance-on-dark: #ffffff;
+
+    --binance-trading-up: #0ecb81;
+    --binance-trading-down: #f6465d;
+    --binance-turquoise: #2dbdb6;
+    --binance-info: #3b82f6;
+
+    /* Legacy mapping for smooth compatibility */
+    --bg-primary: #0b0e11;
+    --bg-secondary: #1e2329;
+    --bg-card: #1e2329;
+    --border-color: #2b3139;
+    --accent-orange: #fcd535;
+    --accent-amber: #f0b90b;
+    --accent-green: #0ecb81;
+    --accent-red: #f6465d;
+    --accent-blue: #3b82f6;
+  }
+
+  body {
+    background-color: #0b0e11;
+    color: #eaecef;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Binance Plex Numerical Monospace */
+  .font-plex {
+    font-family: "IBM Plex Sans", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-feature-settings: "tnum" on, "lnum" on;
+  }
+
+  /* Custom Binance minimalist scrollbars */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0e11;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2b3139;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #474d57;
+  }
+}
+
+/* Binance Elevated Card System */
+.binance-card {
+  background-color: #1e2329;
+  border: 1px solid #2b3139;
+  border-radius: 8px;
+  transition: border-color 0.15s ease-in-out;
+}
+
+.binance-card:hover {
+  border-color: #474d57;
+}
+
+.binance-card-active {
+  background-color: #1e2329;
+  border: 1px solid #fcd535;
+  box-shadow: 0 0 16px rgba(252, 213, 53, 0.12);
+}
+
+.binance-card-elevated {
+  background-color: #2b3139;
+  border: 1px solid #363c45;
+  border-radius: 6px;
+}
+
+/* Binance Primary Button */
+.btn-binance-primary {
+  background-color: #fcd535;
+  color: #181a20;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 6px;
+  padding: 8px 18px;
+  transition: background-color 0.15s ease-in-out, transform 0.05s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-binance-primary:hover:not(:disabled) {
+  background-color: #f0b90b;
+}
+
+.btn-binance-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-binance-primary:disabled {
+  background-color: #3a3a1f;
+  color: #707a8a;
+  cursor: not-allowed;
+}
+
+/* Binance Secondary Button */
+.btn-binance-secondary {
+  background-color: #1e2329;
+  color: #eaecef;
+  border: 1px solid #2b3139;
+  font-weight: 500;
+  font-size: 13px;
+  border-radius: 6px;
+  padding: 8px 16px;
+  transition: all 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-binance-secondary:hover {
+  background-color: #2b3139;
+  color: #ffffff;
+  border-color: #474d57;
+}
+
+/* Trading Up (Green) / Down (Red) Buttons */
+.btn-trading-up {
+  background-color: #0ecb81;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 4px;
+  padding: 8px 16px;
+  transition: opacity 0.15s ease;
+}
+
+.btn-trading-up:hover {
+  opacity: 0.9;
+}
+
+.btn-trading-down {
+  background-color: #f6465d;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 4px;
+  padding: 8px 16px;
+  transition: opacity 0.15s ease;
+}
+
+.btn-trading-down:hover {
+  opacity: 0.9;
+}
+
+/* Backward compatibility aliases */
+.gcs-panel {
+  background-color: #1e2329;
+  border: 1px solid #2b3139;
+  border-radius: 8px;
+}
+
+.gcs-panel-active {
+  border-color: #fcd535;
+}
+
+.gcs-grid-bg {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(234, 236, 239, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(234, 236, 239, 0.03) 1px, transparent 1px);
+}

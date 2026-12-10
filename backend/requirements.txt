@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.10.0
+bleak>=0.22.0
+pyserial>=3.5
+opencv-python>=4.9.0
+opencv-python-headless>=4.9.0
+ultralytics>=8.3.0
+torch>=2.2.0
+torchvision>=0.17.0
+websockets>=12.0
+python-multipart>=0.0.9
+numpy>=1.26.0
+pillow>=10.0.0
