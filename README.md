@@ -4,6 +4,26 @@ FIREYE V2 is an intelligent aerospace-grade Ground Control Station (GCS) designe
 
 Engineered specifically around the confirmed hardware architecture of the **SpeedyBee F405 AIO 40A Bluejay (STM32F405 + ICM-42688P + SPA06-003)**.
 
+## Prototype & Project Results
+
+### Assembled drone prototype
+
+![FIREYE drone prototype assembled on a workbench](docs/results/media/drone-prototype.jpeg)
+
+The photo shows the assembled quadcopter prototype and its onboard electronics.
+
+### Recorded project footage
+
+**Drone prototype footage** — click the preview to open the video on GitHub.
+
+[![Preview of the drone prototype footage](docs/results/media/drone-footage-1-preview.jpg)](docs/results/media/drone-footage-1.mp4)
+
+**Dashboard camera and fire-detection preview** — the recording shows the camera feed and a fire-detection box in the dashboard.
+
+[![Preview of the FIREYE dashboard camera and detection view](docs/results/media/drone-footage-2-preview.jpg)](docs/results/media/drone-footage-2.mp4)
+
+> **Bench safety:** remove all propellers before powering motors for any test, and keep the airframe secured.
+
 ---
 
 ## 1. System Architecture
