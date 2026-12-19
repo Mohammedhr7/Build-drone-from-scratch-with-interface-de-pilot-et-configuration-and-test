@@ -91,7 +91,7 @@ Camera ──[5.8GHz UVC / RTSP / Test Video]──▶ Video Ingestion Service �
 
 ### Step 1: Clone / Enter Project Directory
 ```powershell
-cd C:\Users\mohap\.gemini\antigravity\scratch\fireeye-v2
+cd C:\Users\fireeye-v2
 ```
 
 ### Step 2: Backend Setup
